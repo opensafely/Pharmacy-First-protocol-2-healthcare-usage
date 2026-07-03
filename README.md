@@ -1,4 +1,4 @@
-# Pharmacy-First-protocol-2-healthcare-usage
+# Pharmacy-First-protocol-3-safety
 
 [View on OpenSAFELY](https://jobs.opensafely.org/repo/https%253A%252F%252Fgithub.com%252Fopensafely%252FPharmacy-First-protocol-2-healthcare-usage)
 
